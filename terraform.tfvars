@@ -1,5 +1,10 @@
+aws_region   = "ap-south-1"
+environment  = "dev"
+project_name = "platform-engineering"
 
-aws_region  = "ap-south-1"
-vpc_cidr    = "10.0.0.0/16"
-subnet_cidr = "10.0.1.0/24"
-environment = "dev"
+bucket_name = "platform-engineering-bkusl-20261229"
+
+common_tags = {
+  Owner      = "Platform-Team"
+  Department = "Engineering"
+}

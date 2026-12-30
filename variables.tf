@@ -1,22 +1,21 @@
-
 variable "aws_region" {
-  description = "AWS deployment region"
-  type        = string
-  default     = "ap-south-1"
-}
-
-variable "vpc_cidr" {
-  description = "VPC CIDR range"
-  type        = string
-}
-
-variable "subnet_cidr" {
-  description = "Public subnet CIDR"
-  type        = string
+  type    = string
+  default = "ap-south-1"
 }
 
 variable "environment" {
-  description = "Environment name"
-  type        = string
-  default     = "dev"
+  type = string
+}
+
+variable "project_name" {
+  type = string
+}
+
+variable "bucket_name" {
+  type = string
+}
+
+variable "common_tags" {
+  type    = map(string)
+  default = {}
 }

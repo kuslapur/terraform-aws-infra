@@ -1,19 +1,19 @@
-output "vpc_id" {
-  description = "The ID of the VPC"
-  value       = aws_vpc.main.id
+output "bucket_id" {
+  value = aws_s3_bucket.application.id
 }
 
-output "subnet_id" {
-  description = "The ID of the public subnet"
-  value       = aws_subnet.public.id
+output "bucket_arn" {
+  value = aws_s3_bucket.application.arn
 }
 
-output "internet_gateway_id" {
-  description = "The ID of the Internet Gateway"
-  value       = aws_internet_gateway.igw.id
+output "application_names" {
+  value = local.application_names
 }
 
-output "route_table_id" {
-  description = "The ID of the public route table"
-  value       = aws_route_table.public.id
+output "application_map" {
+  value = local.application_map
+}
+
+output "final_tags" {
+  value = local.common_tags
 }
