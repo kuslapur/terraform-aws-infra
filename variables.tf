@@ -1,21 +1,17 @@
 variable "aws_region" {
-  type    = string
+  description = "aws-region"
+  type = string
   default = "ap-south-1"
+}
+
+variable "instance_type" {
+  description = "instance type"
+  type = string
+  default = t3.micro
 }
 
 variable "environment" {
   type = string
+  default = "dev"
 }
 
-variable "project_name" {
-  type = string
-}
-
-variable "bucket_name" {
-  type = string
-}
-
-variable "common_tags" {
-  type    = map(string)
-  default = {}
-}

@@ -1,19 +1,11 @@
-output "bucket_id" {
-  value = aws_s3_bucket.application.id
+output "instance_id" {
+  value = aws_instance.web.id
 }
 
-output "bucket_arn" {
-  value = aws_s3_bucket.application.arn
+output "security_group_id" {
+  value = aws_security_group.web_sg.id
 }
 
-output "application_names" {
-  value = local.application_names
-}
-
-output "application_map" {
-  value = local.application_map
-}
-
-output "final_tags" {
-  value = local.common_tags
+output "ami_id" {
+  value = data.aws_ami.amazon_linux.id
 }
